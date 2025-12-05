@@ -1,0 +1,1 @@
+The Hotel Booking Management System (HBMS) is designed to efficiently manage hotel reservations, customer information, and room availability through a structured database. This system facilitates seamless interactions between guests and hotels, ensuring a smooth booking process while maintaining accurate records for management.
